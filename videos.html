@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Video</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      background-color: #f4f4f9;
+      display: flex;
+      justify-content: center;
+      padding: 40px 20px;
+      margin: 0;
+    }
+
+    .video-wrapper {
+      width: 100%;
+      max-width: 800px;
+    }
+
+    .video-container {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+      background-color: #000;
+    }
+
+    .video-container iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+
+    /* Fallback box styling */
+    .fallback-box {
+      margin-top: 16px;
+      padding: 14px 16px;
+      background-color: #ffffff;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      font-size: 14px;
+      color: #333;
+    }
+
+    .fallback-box p {
+      margin: 0 0 10px 0;
+    }
+
+    .link-row {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .link-row input {
+      flex: 1;
+      min-width: 200px;
+      padding: 8px 10px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 13px;
+      color: #555;
+      background-color: #f9f9f9;
+    }
+
+    .link-row button {
+      padding: 8px 14px;
+      background-color: #2c3e50;
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 13px;
+    }
+
+    .link-row button:hover {
+      background-color: #1a252f;
+    }
+
+    .direct-link {
+      display: inline-block;
+      margin-top: 8px;
+      color: #0066cc;
+      text-decoration: none;
+    }
+
+    .direct-link:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="video-wrapper">
+    <div class="video-container">
+      <iframe 
+        src="https://drive.google.com/file/d/1GEKETDO8qZY-iRYk0-v7KF1surte_RCQ/preview" 
+        allow="autoplay; fullscreen" 
+        allowfullscreen>
+      </iframe>
+    </div>
+
+    <div class="fallback-box">
+      <p>Can't see the video? Copy and paste this link into your browser, or open it directly:</p>
+      <div class="link-row">
+        <input 
+          type="text" 
+          id="videoLink" 
+          value="https://drive.google.com/file/d/1GEKETDO8qZY-iRYk0-v7KF1surte_RCQ/view?usp=drive_link" 
+          readonly>
+        <button onclick="copyVideoLink(this)">Copy Link</button>
+      </div>
+      <a 
+        class="direct-link" 
+        href="https://drive.google.com/file/d/1GEKETDO8qZY-iRYk0-v7KF1surte_RCQ/view?usp=drive_link" 
+        target="_blank" 
+        rel="noopener noreferrer">
+        Open video in a new tab ↗
+      </a>
+    </div>
+  </div>
+
+  <script>
+    function copyVideoLink(button) {
+      const linkInput = document.getElementById("videoLink");
+      navigator.clipboard.writeText(linkInput.value).then(() => {
+        const originalText = button.textContent;
+        button.textContent = "Copied!";
+        setTimeout(() => {
+          button.textContent = originalText;
+        }, 2000);
+      });
+    }
+  </script>
+
+</body>
+</html>

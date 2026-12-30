@@ -1,0 +1,490 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background-color: #ffffff;
+  color: #1f2326;
+  line-height: 1.5;
+  font: size 20em;
+}
+
+a,
+a:link,
+a:visited,
+a:hover,
+a:active {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Full-bleed Hero with Navbar inside */
+.hero {
+  min-height: 580px;
+  padding: 24px 48px 72px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  color: #ffffff;
+  text-align: center;
+  background-color: #1c2833;
+  background-image:
+    linear-gradient(to bottom, rgba(20, 35, 55, 0.55), rgba(10, 15, 22, 0.72)),
+    url("files/herb-background.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Navbar floating on top of hero */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+}
+
+.nav-brand {
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 28px;
+}
+
+.nav-links a:hover {
+  text-decoration: underline;
+}
+
+/* Centered Hero Text */
+.hero-content {
+  max-width: 680px;
+  margin: 40px auto 0;
+}
+
+.hero-content h1 {
+  font-size: clamp(38px, 6vw, 60px);
+  font-weight: 400;
+  line-height: 1.1;
+  margin-bottom: 18px;
+}
+
+.hero-content h1 em {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-style: italic;
+}
+
+.hero-content p {
+  font-size: 15px;
+  color: rgba(255, 255, 255, 0.88);
+  max-width: 500px;
+  margin: 0 auto 28px;
+}
+
+.hero-btn,
+.hero-btn:link,
+.hero-btn:visited {
+  display: inline-block;
+  background-color: #ffffff;
+  color: #1f2326;
+  padding: 12px 28px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.hero-btn:hover {
+  background-color: #e9ecef;
+}
+
+/* White Section Below */
+.resources {
+  padding: 64px 32px 80px;
+  text-align: center;
+  background-color: #ffffff;
+}
+
+.section-pill {
+  display: inline-block;
+  background-color: #f1f2f4;
+  color: #5a6068;
+  font-size: 11px;
+  letter-spacing: 1px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  margin-bottom: 18px;
+}
+
+.resources h2 {
+  font-size: clamp(30px, 4vw, 44px);
+  font-weight: 400;
+  line-height: 1.15;
+  margin-bottom: 48px;
+}
+
+.resources h2 em {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-style: italic;
+}
+
+/* 5 Cards Row (Center Card Highlighted) */
+.cards-row {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 18px;
+  align-items: center;
+  max-width: 1160px;
+  margin: 0 auto;
+}
+
+.card {
+  position: relative;
+  height: 290px;
+  border-radius: 20px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  text-align: left;
+  color: #ffffff;
+  background:
+    linear-gradient(to top, rgba(15, 22, 28, 0.85), rgba(15, 22, 28, 0.25)),
+    url("files/123.jpg") center/cover no-repeat;
+  transition: transform 0.2s ease;
+}
+.card {
+  position: relative;
+  height: 290px;
+  border-radius: 20px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  text-align: left;
+  color: #ffffff;
+  background:
+    linear-gradient(to top, rgba(15, 22, 28, 0.85), rgba(15, 22, 28, 0.25)),
+    url("files/herb-background.jpg") center/cover no-repeat;
+  transition: transform 0.2s ease;
+}.card {
+  position: relative;
+  height: 290px;
+  border-radius: 20px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  text-align: left;
+  color: #ffffff;
+  transition: transform 0.2s ease;
+}
+
+.card.featured {
+  height: 330px;
+}
+
+.card-1 {
+  background: linear-gradient(to top, rgba(15, 22, 28, 0.85), rgba(15, 22, 28, 0.2)),
+  url("files/123.jpg") center/cover no-repeat;
+}
+
+.card-2 {
+  background: linear-gradient(to top, rgba(15, 22, 28, 0.85), rgba(15, 22, 28, 0.2)),
+ url("files/456.jpg") center/cover no-repeat;
+}
+
+.card-3 {
+  background: linear-gradient(to top, rgba(15, 22, 28, 0.85), rgba(15, 22, 28, 0.2)),
+  url("files/789.jpg") center/cover no-repeat;
+}
+
+.card-4 {
+  background: linear-gradient(to top, rgba(15, 22, 28, 0.85), rgba(15, 22, 28, 0.2)),
+ url("files/1212.jpg") center/cover no-repeat;
+}
+
+.card-5 {
+  background: linear-gradient(to top, rgba(15, 22, 28, 0.85), rgba(15, 22, 28, 0.2)),
+ url("files/360.jpg") center/cover no-repeat;
+}
+
+.card.featured {
+  height: 330px;
+}
+/* Subpage Hero (used by links.html) */
+.subpage-hero {
+  padding: 24px 48px 56px;
+  color: #ffffff;
+  text-align: center;
+  background-color: #1c2833;
+  background-image:
+    linear-gradient(to bottom, rgba(20, 35, 55, 0.65), rgba(10, 15, 22, 0.82)),
+    url("files/herb-background.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.subpage-header {
+  max-width: 640px;
+  margin: 48px auto 0;
+}
+
+.subpage-header h1 {
+  font-size: clamp(32px, 5vw, 48px);
+  font-weight: 400;
+  margin: 8px 0 12px;
+}
+
+.subpage-header h1 em {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-style: italic;
+}
+
+.subpage-header p {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.86);
+}
+
+/* Related Links Cards */
+.links-page {
+  padding: 56px 24px 80px;
+  background-color: #f8f9fa;
+}
+
+.links-list {
+  max-width: 780px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.link-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  padding: 22px 26px;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.link-card:hover {
+  transform: translateY(-2px);
+  border-color: #1f2326;
+}
+
+.link-tag {
+  display: inline-block;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  color: #5a6068;
+  background-color: #f1f2f4;
+  padding: 4px 10px;
+  border-radius: 999px;
+  margin-bottom: 8px;
+}
+
+.link-meta h3 {
+  font-size: 17px;
+  font-weight: 600;
+  color: #1f2326;
+  margin-bottom: 4px;
+}
+
+.link-meta p {
+  font-size: 13px;
+  color: #4b5563;
+}
+
+.link-arrow {
+  font-size: 20px;
+  color: #1f2326;
+}
+
+.back-wrap {
+  text-align: center;
+  margin-top: 36px;
+}
+
+.back-btn,
+.back-btn:visited {
+  display: inline-block;
+  padding: 10px 24px;
+  border-radius: 999px;
+  background-color: #1f2326;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+}
+
+.card-info h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.card-info p {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.82);
+  margin-bottom: 14px;
+}
+
+.card-btn {
+  display: block;
+  text-align: center;
+  background-color: #ffffff;
+  color: #1f2326;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 8px 14px;
+  border-radius: 999px;
+}
+
+@media (max-width: 900px) {
+  .cards-row {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .card.featured {
+    height: 290px;
+  }
+}
+/* Frosted abstract box directly beneath the title */
+.abstract-box {
+  max-width: 600px;
+  margin: 0 auto 20px;
+  padding: 16px 22px;
+  text-align: left;
+  border-radius: 16px;
+  background-color: rgba(15, 23, 32, 0.58);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  backdrop-filter: blur(8px);
+}
+
+.abstract-label {
+  display: block;
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  color: rgba(255, 255, 255, 0.72);
+  margin-bottom: 6px;
+}
+
+.abstract-box p {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.94);
+}
+/* Authors / Team Section */
+.authors {
+  padding: 64px 32px 88px;
+  text-align: center;
+  background-color: #f8f9fa;
+  border-top: 1px solid #e5e7eb;
+}
+
+.authors h2 {
+  font-size: clamp(28px, 3.8vw, 40px);
+  font-weight: 400;
+  line-height: 1.15;
+  margin-bottom: 40px;
+}
+
+.authors h2 em {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-style: italic;
+}
+
+.authors-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 24px;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.author-card {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 20px;
+  padding: 28px 20px;
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+
+.author-card:hover {
+  transform: translateY(-4px);
+}
+
+.author-photo {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: top;
+  margin: 0 auto 16px;
+  display: block;
+  border: 3px solid #f1f2f4;
+}
+
+.author-card h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1f2326;
+  margin-bottom: 8px;
+}
+
+.author-meta {
+  font-size: 13px;
+  color: #4b5563;
+  margin-bottom: 4px;
+  word-break: break-word;
+}
+
+.author-meta a,
+.author-meta a:visited {
+  color: #1f2326;
+  text-decoration: underline;
+}
+/* Vintage Philippines  */
+.resources {
+  position: relative;
+  padding: 72px 32px 84px;
+  text-align: center;
+  background-color: #f4dfae;
+  background-image:
+    linear-gradient(
+      to bottom,
+      rgba(226, 208, 165, 0.86),
+      rgba(176, 164, 136, 0.9)
+    ),}
+
+/* Optional: subtle vintage map on the Authors section too */
+.authors {
+  padding: 68px 32px 88px;
+  text-align: center;
+  background-color: #efe5cf;
+  background-image:
+    linear-gradient(
+      rgba(239, 229, 207, 0.90),
+      rgba(239, 229, 207, 0.94)
+    ),
+    url("files/world.jpg");
+  background-size: cover, cover;
+  background-position: center, center;
+  background-repeat: no-repeat, no-repeat;
+  border-top: 4px double #9e7e52;
+}
